@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster Lab</title>
+<link rel="stylesheet" href="styleTemario(G2).css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">MONSTER LAB</div>
+  <div>
+    <a href="#coleccion">Colección</a>
+    <a href="#laboratorio">Laboratorio</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <p class="eyebrow">Trabajo de Temario - 5to Bachillerato</p>
+  <h1>Mezcla tu lata</h1>
+  <p class="lede">Seis sabores distintos y muchas combinaciones posibles. Elegí una lata en cada columna y mirá qué mezcla se forma y cuánto cuesta.</p>
+  <div class="hero-cta">
+    <a href="#coleccion" class="btn">Ver colección</a>
+    <a href="#laboratorio" class="btn btn-ghost">Ir al laboratorio</a>
+  </div>
+</section>
+
+<section id="coleccion">
+  <div class="section-head">
+    <h2>Nuestra colección</h2>
+    <p>Seis sabores base</p>
+  </div>
+
+  <div class="can-grid">
+
+    <div class="can-card">
+      <img src="https://web-assests.monsterenergy.com/mnst/91a6946f-d6f5-4f3a-840a-51226406e7cc.webp" alt="Descripción de la imagen" width="90px" height="200px">
+
+      <h3>Mango</h3>
+      <p class="meta">Sabor dulce y tropical.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+    <div class="can-card">
+      <img src="https://web-assests.monsterenergy.com/mnst/1655d23e-47cd-4d1f-bd0d-a1465525ac8b.webp" alt="Descripción de la imagen" width="90px" height="200px">
+      <h3>Fresa</h3>
+      <p class="meta">Sabor frutal, dulce y suave.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+    <div class="can-card">
+     <img src="https://web-assests.monsterenergy.com/mnst/ceba35bc-553e-47bc-88c0-42427e759413.webp" alt="Descripción de la imagen" width="90px" height="200px">      <h3>Limón</h3>
+      <p class="meta">Sabor cítrico y refrescante.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+    <div class="can-card">
+       <img src="https://web-assests.monsterenergy.com/mnst/fbab9c33-005c-4c95-92e0-762e5605786e.webp" alt="Descripción de la imagen" width="90px" height="200px">
+      <h3>Sandía</h3>
+      <p class="meta">Sabor fresco de verano.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+    <div class="can-card">
+       <img src="https://web-assests.monsterenergy.com/mnst/5953eb09-13e9-452a-8fb6-470ff017ebb2.webp" alt="Descripción de la imagen" width="90px" height="200px">
+      <h3>Uva</h3>
+      <p class="meta">Sabor intenso y dulce.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+    <div class="can-card">
+       <img src="https://web-assests.monsterenergy.com/mnst/f991f441-1f97-4bbb-8ce4-d1bf54d7eb30.webp" alt="Descripción de la imagen" width="90px" height="200px">
+      <h3>Menta</h3>
+      <p class="meta">Sabor fresco y ligero.</p>
+      <p class="precio">Precio: Q16</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="laboratorio" class="lab">
+  <div class="lab-copy">
+    <h2>El laboratorio</h2>
+    <p>Elegí una lata en la columna A y otra en la columna B. El resultado y el precio total van a aparecer solos abajo.</p>
+  </div>
+
+  <form class="mixer">
+
+    <div class="picker-columns">
+
+      <div class="picker-group">
+        <h3>Lata A</h3>
+        <div class="picker-row">
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-mango" class="oculto">
+            <span class="cc-can can-mango"></span>
+            <span class="cc-label">Mango</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-fresa" class="oculto">
+            <span class="cc-can can-fresa"></span>
+            <span class="cc-label">Fresa</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-limon" class="oculto">
+            <span class="cc-can can-limon"></span>
+            <span class="cc-label">Limón</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-sandia" class="oculto">
+            <span class="cc-can can-sandia"></span>
+            <span class="cc-label">Sandía</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-uva" class="oculto">
+            <span class="cc-can can-uva"></span>
+            <span class="cc-label">Uva</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latA" id="a-menta" class="oculto">
+            <span class="cc-can can-menta"></span>
+            <span class="cc-label">Menta</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+        </div>
+      </div>
+
+      <div class="picker-group">
+        <h3>Lata B</h3>
+        <div class="picker-row">
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-mango" class="oculto">
+            <span class="cc-can can-mango"></span>
+            <span class="cc-label">Mango</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-fresa" class="oculto">
+            <span class="cc-can can-fresa"></span>
+            <span class="cc-label">Fresa</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-limon" class="oculto">
+            <span class="cc-can can-limon"></span>
+            <span class="cc-label">Limón</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-sandia" class="oculto">
+            <span class="cc-can can-sandia"></span>
+            <span class="cc-label">Sandía</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-uva" class="oculto">
+            <span class="cc-can can-uva"></span>
+            <span class="cc-label">Uva</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+          <label class="can-choice">
+            <input type="radio" name="latB" id="b-menta" class="oculto">
+            <span class="cc-can can-menta"></span>
+            <span class="cc-label">Menta</span>
+            <span class="cc-badge">✓</span>
+          </label>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="beaker">
+
+      <p class="result-placeholder">Elegí una lata en cada columna para ver la mezcla</p>
+
+      <div class="result res-mango-fresa">
+        <div class="result-swatch sw-mango-fresa"></div>
+        <div>
+          <p class="result-name">Explosión Tropical</p>
+          <p class="result-tag">Mango + Fresa</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-mango-limon">
+        <div class="result-swatch sw-mango-limon"></div>
+        <div>
+          <p class="result-name">Combo Cítrico</p>
+          <p class="result-tag">Mango + Limón</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-mango-sandia">
+        <div class="result-swatch sw-mango-sandia"></div>
+        <div>
+          <p class="result-name">Verano Loco</p>
+          <p class="result-tag">Mango + Sandía</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-mango-uva">
+        <div class="result-swatch sw-mango-uva"></div>
+        <div>
+          <p class="result-name">Mezcla Atrevida</p>
+          <p class="result-tag">Mango + Uva</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-mango-menta">
+        <div class="result-swatch sw-mango-menta"></div>
+        <div>
+          <p class="result-name">Fresco Exótico</p>
+          <p class="result-tag">Mango + Menta</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-fresa-limon">
+        <div class="result-swatch sw-fresa-limon"></div>
+        <div>
+          <p class="result-name">Dulce y Ácido</p>
+          <p class="result-tag">Fresa + Limón</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-fresa-sandia">
+        <div class="result-swatch sw-fresa-sandia"></div>
+        <div>
+          <p class="result-name">Doble Rojo</p>
+          <p class="result-tag">Fresa + Sandía</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-fresa-uva">
+        <div class="result-swatch sw-fresa-uva"></div>
+        <div>
+          <p class="result-name">Berry Punch</p>
+          <p class="result-tag">Fresa + Uva</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-fresa-menta">
+        <div class="result-swatch sw-fresa-menta"></div>
+        <div>
+          <p class="result-name">Fresa Fresca</p>
+          <p class="result-tag">Fresa + Menta</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-limon-sandia">
+        <div class="result-swatch sw-limon-sandia"></div>
+        <div>
+          <p class="result-name">Splash Verde</p>
+          <p class="result-tag">Limón + Sandía</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-limon-uva">
+        <div class="result-swatch sw-limon-uva"></div>
+        <div>
+          <p class="result-name">Chispa Ácida</p>
+          <p class="result-tag">Limón + Uva</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-limon-menta">
+        <div class="result-swatch sw-limon-menta"></div>
+        <div>
+          <p class="result-name">Menta Cítrica</p>
+          <p class="result-tag">Limón + Menta</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-sandia-uva">
+        <div class="result-swatch sw-sandia-uva"></div>
+        <div>
+          <p class="result-name">Fusión Frutal</p>
+          <p class="result-tag">Sandía + Uva</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-sandia-menta">
+        <div class="result-swatch sw-sandia-menta"></div>
+        <div>
+          <p class="result-name">Sandía Fresca</p>
+          <p class="result-tag">Sandía + Menta</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+      <div class="result res-uva-menta">
+        <div class="result-swatch sw-uva-menta"></div>
+        <div>
+          <p class="result-name">Uva Glacial</p>
+          <p class="result-tag">Uva + Menta</p>
+          <p class="result-price">Total: Q20</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tamano">
+      <h3>Elegí el tamaño del vaso</h3>
+      <div class="tamano-row">
+
+        <label class="size-choice">
+          <input type="radio" name="tamano" id="size-p" class="oculto" checked>
+          <span>Pequeña</span>
+        </label>
+
+        <label class="size-choice">
+          <input type="radio" name="tamano" id="size-m" class="oculto">
+          <span>Mediana</span>
+        </label>
+
+        <label class="size-choice">
+          <input type="radio" name="tamano" id="size-g" class="oculto">
+          <span>Grande</span>
+        </label>
+
+      </div>
+
+      <p class="extra extra-p">Extra por tamaño: Q0</p>
+      <p class="extra extra-m">Extra por tamaño: Q3</p>
+      <p class="extra extra-g">Extra por tamaño: Q6</p>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p class="marca">Monster Lab</p>
+  <p class="derechos">Derechos registrados para el Grupo 2 de Temario</p>
+</footer>
+
+</body>
+</html>
